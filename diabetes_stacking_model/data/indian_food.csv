@@ -1,0 +1,31 @@
+food,type,glycemic_index,recommendation_notes
+Brown rice,grain,55,Lower GI alternative to white rice
+Ragi (finger millet),grain,54,High fiber; good for glucose control
+Bajra (pearl millet),grain,55,Whole grain; supports steady glucose
+Whole wheat roti,bread,62,Moderate GI; portion control advised
+Multigrain roti,bread,58,Better GI with mixed grains
+Oats,grain,55,Soluble fiber helps reduce HbA1c
+Quinoa,grain,53,Complete protein; low GI
+Moong dal (green gram),legume,31,High protein; very low GI
+Chana (chickpeas),legume,28,Low GI; good satiety
+Rajma (kidney beans),legume,24,Low GI; fiber-rich
+Masoor dal (red lentils),legume,32,Low GI; easy to digest
+Paneer,curry,27,Low carb protein; watch fat intake
+Curd (plain yogurt),dairy,36,Supports gut health; low GI
+Vegetable salad,vegetable,15,Very low GI; high micronutrients
+Leafy greens (spinach methi),vegetable,15,Very low GI; nutrient-dense
+Apple,fruit,36,Low GI fruit; portion control
+Orange,fruit,43,Low GI; vitamin C
+Guava,fruit,20,Very low GI; high fiber
+Berries,fruit,25,Very low GI; antioxidants
+Walnuts,nut,15,Healthy fats; low GI
+Almonds,nut,15,Healthy fats; low GI
+Olive oil,fat,0,Healthy fat; use for cooking/dressing
+White rice,grain,73,High GI; avoid or limit
+Maida (refined flour),flour,85,Very high GI; avoid
+Paratha (maida),bread,78,High GI and fat; avoid
+Poori,bread,80,High GI and deep-fried; avoid
+Jalebi,sweet,95,Very high sugar; avoid
+Gulab Jamun,sweet,82,High sugar and fat; avoid
+Ladoo (boondi),sweet,88,High sugar; avoid
+Soft drinks,sweet,90,High sugar; avoid completely
